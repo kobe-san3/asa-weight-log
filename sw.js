@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = "asa-weight-log-1.0.1";
+const CACHE = "asa-weight-log-1.1.0";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest",
   "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./icon-180.png"];
 
